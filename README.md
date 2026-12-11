@@ -22,6 +22,9 @@ staff — built for the **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026**
    that swing Game 2, comfort picks worth banning, shallow champion pools to
    attack, and observed Fearless pool math. Every insight carries its sample
    size.
+5. **Coach brief export** — one click downloads a Markdown brief of the whole
+   series (format, score, per-game picks/bans, model read, Fearless locks)
+   ready to paste into prep docs or team chat.
 
 ## Project layout
 
