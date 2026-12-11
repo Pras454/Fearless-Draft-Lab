@@ -156,3 +156,19 @@ table, patch/event info, and suggestion buttons performing draft actions.
 - Junie CLI (headless, Junie Lite) for app polish tasks, with session logs.
 - `AI_SHOWCASE.md` for the $1,000 workflow-story bonus.
 - Demo video (<3 min, public YouTube) + Devpost submission.
+
+## Phase 3 progress (11 Dec 2026)
+- Registration re-verified: Devpost welcome email 24 Nov 2026 carries both
+  the All Products Pack code and the AI Ultimate code (2 months each);
+  registrant update emails still arriving (latest 11 Dec 2026).
+- Junie CLI retry 11 Dec 2026: binary runs (26.9.7), auth token accepted
+  locally, but the run still fails with "Connection failed" — the sandbox
+  network guard blocks the Java CLI's TCP path to JetBrains hosts. No files
+  were changed by Junie; no `.junie/` evidence is claimed.
+- Coach brief export shipped instead by the build agent: one-click Markdown
+  series brief (format, score, per-game picks/bans, model read, Fearless
+  locks). Verified: `node --check` clean, app + data serve HTTP 200.
+- `DEMO-PLAN.md` added: <3 min English demo script + production checklist.
+- Remaining for submit: genuine JetBrains-tool evidence (Junie run once the
+  network path opens, or a JetBrains IDE session), AI_SHOWCASE.md, demo
+  video upload, Devpost form. Deadline 13 Jan 2027 02:00 WIB.
